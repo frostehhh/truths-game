@@ -43,8 +43,9 @@ function render() {
     const box = document.createElement('button');
     box.className = `box ${BOX_COLORS[i]}`;
     box.dataset.index = i;
-    box.setAttribute('aria-label', `${BOX_LABELS[i]}: ${option.join('. ')}`);
-    const optionsHTML = option
+    const lines = Array.isArray(option) ? option : [option];
+    box.setAttribute('aria-label', `${BOX_LABELS[i]}: ${lines.join('. ')}`);
+    const optionsHTML = lines
       .map(s => `<span class="box-statement">${s}</span>`)
       .join('<div class="stmt-divider"></div>');
     box.innerHTML = `

@@ -1,905 +1,1672 @@
 [
   {
-    "statements": [
-      "A box next to this box contains gems",
-      "Both boxes next to this box contain gems",
-      "A box next to this box is true"
+    "options": [
+      [
+        "A box next to this box contains gems"
+      ],
+      [
+        "Both boxes next to this box contain gems"
+      ],
+      [
+        "A box next to this box is true"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "A box next to this box contains gems",
-      "",
-      "A box next to this box displays a false statement"
+    "options": [
+      [
+        "A box next to this box contains gems"
+      ],
+      [],
+      [
+        "A box next to this box displays a false statement"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "A box with a false statement contains the gems",
-      "The statement on the blue box is true",
-      "The blue box contains the gems"
+    "options": [
+      [
+        "A box with a false statement contains the gems"
+      ],
+      [
+        "The statement on the blue box is true"
+      ],
+      [
+        "The blue box contains the gems"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "All three statements are false",
-      "Two statements are false",
-      "The gems are in a box with a false statement"
+    "options": [
+      [
+        "All three statements are false"
+      ],
+      [
+        "Two statements are false"
+      ],
+      [
+        "The gems are in a box with a false statement"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "Boxes next to this box contain gems",
-      "Boxes next to this box contain gems",
-      "Boxes next to this box contain gems"
+    "options": [
+      [
+        "Boxes next to this box contain gems"
+      ],
+      [
+        "Boxes next to this box contain gems"
+      ],
+      [
+        "Boxes next to this box contain gems"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "Every box is black",
-      "Every box contains gems",
-      "The statement on one of the other two boxes would be true if you replaced the word 'every' with the word 'this'"
+    "options": [
+      [
+        "Every box is black"
+      ],
+      [
+        "Every box contains gems"
+      ],
+      [
+        "The statement on one of the other two boxes would be true if you replaced the word 'every' with the word 'this'"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "Gems are in both the black box and the white box",
-      "Gems are in both the blue box and the black box",
-      "Gems are not in the white box or the blue box"
+    "options": [
+      [
+        "Gems are in both the black box and the white box"
+      ],
+      [
+        "Gems are in both the blue box and the black box"
+      ],
+      [
+        "Gems are not in the white box or the blue box"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "One of the other boxes is false",
-      "You will open this box and find it empty",
-      "The blue box is true"
+    "options": [
+      [
+        "One of the other boxes is false"
+      ],
+      [
+        "You will open this box and find it empty"
+      ],
+      [
+        "The blue box is true"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "One of the other statements is false",
-      "One of the other boxes contains gems",
-      "If you replace the word 'one' in the other two statements with 'both' they will both be false"
+    "options": [
+      [
+        "One of the other statements is false"
+      ],
+      [
+        "One of the other boxes contains gems"
+      ],
+      [
+        "If you replace the word 'one' in the other two statements with 'both' they will both be false"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "One of the other two boxes is false",
-      "You will open this box and find it empty",
-      "The blue box is true"
+    "options": [
+      [
+        "One of the other two boxes is false"
+      ],
+      [
+        "You will open this box and find it empty"
+      ],
+      [
+        "The blue box is true"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "Only one box is true",
-      "Only one box contains the gems",
-      "The gems are in the white box"
+    "options": [
+      [
+        "Only one box is true"
+      ],
+      [
+        "Only one box contains the gems"
+      ],
+      [
+        "The gems are in the white box"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "Only one box is true",
-      "The black box contains the gems",
-      "The blue box contains the gems"
+    "options": [
+      [
+        "Only one box is true"
+      ],
+      [
+        "The black box contains the gems"
+      ],
+      [
+        "The blue box contains the gems"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "Only one box next to this box is false and it contains gems",
-      "Only one box next to this box is false and it contains gems",
-      "Only one box next to this box is false and it contains gems"
+    "options": [
+      [
+        "Only one box next to this box is false and it contains gems"
+      ],
+      [
+        "Only one box next to this box is false and it contains gems"
+      ],
+      [
+        "Only one box next to this box is false and it contains gems"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "Only one statement is false",
-      "Only one statement is true",
-      "The gems are in a box with a false statement"
+    "options": [
+      [
+        "Only one statement is false"
+      ],
+      [
+        "Only one statement is true"
+      ],
+      [
+        "The gems are in a box with a false statement"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The black box contains the gems",
-      "This box and the blue box are empty",
-      "All three boxes are empty"
+    "options": [
+      [
+        "The black box contains the gems"
+      ],
+      [
+        "This box and the blue box are empty"
+      ],
+      [
+        "All three boxes are empty"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The black box is black",
-      "The black box is true",
-      "The black box is empty"
+    "options": [
+      [
+        "The black box is black"
+      ],
+      [
+        "The black box is true"
+      ],
+      [
+        "The black box is empty"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The black box is false",
-      "The black box is true",
-      "A false box contains the gems"
+    "options": [
+      [
+        "The black box is false"
+      ],
+      [
+        "The black box is true"
+      ],
+      [
+        "A false box contains the gems"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The black box is not empty",
-      "The statement on the black box is true",
-      "A box with a false statement contains the gems"
+    "options": [
+      [
+        "The black box is not empty"
+      ],
+      [
+        "The statement on the black box is true"
+      ],
+      [
+        "A box with a false statement contains the gems"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The black box is true",
-      "The gems are in the true box",
-      "The blue box is true"
+    "options": [
+      [
+        "The black box is true"
+      ],
+      [
+        "The gems are in the true box"
+      ],
+      [
+        "The blue box is true"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The box next to this box is false",
-      "A box next to this box is true",
-      "The box next to this box contains gems"
+    "options": [
+      [
+        "The box next to this box is false"
+      ],
+      [
+        "A box next to this box is true"
+      ],
+      [
+        "The box next to this box contains gems"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The empty boxes are both true",
-      "The empty boxes are both false",
-      "This is not an empty box"
+    "options": [
+      [
+        "The empty boxes are both true"
+      ],
+      [
+        "The empty boxes are both false"
+      ],
+      [
+        "This is not an empty box"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The empty boxes are both true",
-      "The gems are in the black box",
-      "This is not an empty box"
+    "options": [
+      [
+        "The empty boxes are both true"
+      ],
+      [
+        "The gems are in the black box"
+      ],
+      [
+        "This is not an empty box"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The empty boxes both have true statements",
-      "The blue box has a true statement",
-      "This box contains the gems"
+    "options": [
+      [
+        "The empty boxes both have true statements"
+      ],
+      [
+        "The blue box has a true statement"
+      ],
+      [
+        "This box contains the gems"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The gems are in a box with a false statement",
-      "The blue box is false",
-      "The white box is false"
+    "options": [
+      [
+        "The gems are in a box with a false statement"
+      ],
+      [
+        "The blue box is false"
+      ],
+      [
+        "The white box is false"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The gems are in a box with a statement",
-      "",
-      "The white box does not have a statement"
+    "options": [
+      [
+        "The gems are in a box with a statement"
+      ],
+      [],
+      [
+        "The white box does not have a statement"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The gems are in a box with a statement containing the letter \"B\"",
-      "The blue box is true",
-      "The gems are in a box with a statement containing the letter \"U\""
+    "options": [
+      [
+        "The gems are in a box with a statement containing the letter \"B\""
+      ],
+      [
+        "The blue box is true"
+      ],
+      [
+        "The gems are in a box with a statement containing the letter \"U\""
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The gems are in another box",
-      "The truth is on another box",
-      "The words \"another box\" are on another box"
+    "options": [
+      [
+        "The gems are in another box"
+      ],
+      [
+        "The truth is on another box"
+      ],
+      [
+        "The words \"another box\" are on another box"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The gems are in the black box",
-      "The gems are in the white box",
-      "Only one box displays a true statement"
+    "options": [
+      [
+        "The gems are in the black box"
+      ],
+      [
+        "The gems are in the white box"
+      ],
+      [
+        "Only one box displays a true statement"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The gems are in the black box",
-      "This statement is of no help at all",
-      "This box and the blue box are both false"
+    "options": [
+      [
+        "The gems are in the black box"
+      ],
+      [
+        "This statement is of no help at all"
+      ],
+      [
+        "This box and the blue box are both false"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The gems are in the black box",
-      "",
-      "The gems are in a box with a statement"
+    "options": [
+      [
+        "The gems are in the black box"
+      ],
+      [],
+      [
+        "The gems are in a box with a statement"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The gems are in the black box",
-      "The gems are not in this box",
-      "The statements on the other two boxes are true"
+    "options": [
+      [
+        "The gems are in the black box"
+      ],
+      [
+        "The gems are not in this box"
+      ],
+      [
+        "The statements on the other two boxes are true"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The gems are in the black box",
-      "Every statement with the word black is false",
-      "The gems are in the blue box"
+    "options": [
+      [
+        "The gems are in the black box"
+      ],
+      [
+        "Every statement with the word black is false"
+      ],
+      [
+        "The gems are in the blue box"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The gems are in the box with the word \"blue\" on it",
-      "",
-      "The gems are in a box that is actually blue"
+    "options": [
+      [
+        "The gems are in the box with the word \"blue\" on it"
+      ],
+      [],
+      [
+        "The gems are in a box that is actually blue"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The gems are in the false box",
-      "The gems are in the false box",
-      "Only one of the other boxes is false"
+    "options": [
+      [
+        "The gems are in the false box"
+      ],
+      [
+        "The gems are in the false box"
+      ],
+      [
+        "Only one of the other boxes is false"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The gems are in the only box with a true statement",
-      "One of the other boxes is true",
-      "The gems are in the only box with a false statement"
+    "options": [
+      [
+        "The gems are in the only box with a true statement"
+      ],
+      [
+        "One of the other boxes is true"
+      ],
+      [
+        "The gems are in the only box with a false statement"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The gems are in the only true box",
-      "Only one statement is true",
-      "The gems are in the blue box"
+    "options": [
+      [
+        "The gems are in the only true box"
+      ],
+      [
+        "Only one statement is true"
+      ],
+      [
+        "The gems are in the blue box"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The gems are in the white box",
-      "Statements with the word \"white\" are always true",
-      "The statement on the white box is true"
+    "options": [
+      [
+        "The gems are in the white box"
+      ],
+      [
+        "Statements with the word \"white\" are always true"
+      ],
+      [
+        "The statement on the white box is true"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The gems are in the white box",
-      "A box with a false statement contains the gems",
-      "The statement on the white box is true"
+    "options": [
+      [
+        "The gems are in the white box"
+      ],
+      [
+        "A box with a false statement contains the gems"
+      ],
+      [
+        "The statement on the white box is true"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The gems are in the white box",
-      "The other two statements are both true",
-      "The gems are not in the blue box"
+    "options": [
+      [
+        "The gems are in the white box"
+      ],
+      [
+        "The other two statements are both true"
+      ],
+      [
+        "The gems are not in the blue box"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The gems are in this box",
-      "The gems are in a box next to this box",
-      "The gems are in the blue box"
+    "options": [
+      [
+        "The gems are in this box"
+      ],
+      [
+        "The gems are in a box next to this box"
+      ],
+      [
+        "The gems are in the blue box"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The gems are in this box",
-      "This statement is of no help of all",
-      "The gems are in the blue box"
+    "options": [
+      [
+        "The gems are in this box"
+      ],
+      [
+        "This statement is of no help of all"
+      ],
+      [
+        "The gems are in the blue box"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The gems are not in a box with a true statement",
-      "The statement on the blue box is as true as this statement",
-      "The gems are not in a box with a true statement"
+    "options": [
+      [
+        "The gems are not in a box with a true statement"
+      ],
+      [
+        "The statement on the blue box is as true as this statement"
+      ],
+      [
+        "The gems are not in a box with a true statement"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The gems are not in the black box",
-      "This statement is as true as the statement on the black box",
-      "The gems are in the white box"
+    "options": [
+      [
+        "The gems are not in the black box"
+      ],
+      [
+        "This statement is as true as the statement on the black box"
+      ],
+      [
+        "The gems are in the white box"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The gems are not in the box with a unique statement",
-      "This statement is unique",
-      "The gems are not in the box with a unique statement"
+    "options": [
+      [
+        "The gems are not in the box with a unique statement"
+      ],
+      [
+        "This statement is unique"
+      ],
+      [
+        "The gems are not in the box with a unique statement"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The gems are not in the white box",
-      "The gems are not in this box",
-      "The gems are in this box"
+    "options": [
+      [
+        "The gems are not in the white box"
+      ],
+      [
+        "The gems are not in this box"
+      ],
+      [
+        "The gems are in this box"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The gems are not in this box",
-      "The blue box is true",
-      "The gems are in this box"
+    "options": [
+      [
+        "The gems are not in this box"
+      ],
+      [
+        "The blue box is true"
+      ],
+      [
+        "The gems are in this box"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The gems are not in this box",
-      "The gems are in this box",
-      "The white box is true"
+    "options": [
+      [
+        "The gems are not in this box"
+      ],
+      [
+        "The gems are in this box"
+      ],
+      [
+        "The white box is true"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The gems are on the desk",
-      "The gems are in this box",
-      "The gems are on the floor"
+    "options": [
+      [
+        "The gems are on the desk"
+      ],
+      [
+        "The gems are in this box"
+      ],
+      [
+        "The gems are on the floor"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The gems are on the table behind you",
-      "The gems are in this box",
-      "Every statement claiming where the gems are is false. The gems are in the blue box"
+    "options": [
+      [
+        "The gems are on the table behind you"
+      ],
+      [
+        "The gems are in this box"
+      ],
+      [
+        "Every statement claiming where the gems are is false. The gems are in the blue box"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The letter 'B' appears twice on the box that contains the gems",
-      "All statements that contain more than one 'B' are true",
-      "The blue box contains the gems"
+    "options": [
+      [
+        "The letter 'B' appears twice on the box that contains the gems"
+      ],
+      [
+        "All statements that contain more than one 'B' are true"
+      ],
+      [
+        "The blue box contains the gems"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The other two boxes are true",
-      "The other two boxes are blue",
-      "The other two boxes are empty"
+    "options": [
+      [
+        "The other two boxes are true"
+      ],
+      [
+        "The other two boxes are blue"
+      ],
+      [
+        "The other two boxes are empty"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The statement on the white box is true",
-      "There is a second wind-up key in this room*",
-      "This box and the white box are both empty"
+    "options": [
+      [
+        "The statement on the white box is true"
+      ],
+      [
+        "There is a second wind-up key in this room*"
+      ],
+      [
+        "This box and the white box are both empty"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The statement on this box is true",
-      "The statement on this box is true",
-      "Boxes that claim to be true contain gems"
+    "options": [
+      [
+        "The statement on this box is true"
+      ],
+      [
+        "The statement on this box is true"
+      ],
+      [
+        "Boxes that claim to be true contain gems"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The true boxes are both empty",
-      "The false boxes are both true",
-      "The gems are in the blue box"
+    "options": [
+      [
+        "The true boxes are both empty"
+      ],
+      [
+        "The false boxes are both true"
+      ],
+      [
+        "The gems are in the blue box"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The white box is empty",
-      "The blue box is false",
-      "The empty boxes both have false statements"
+    "options": [
+      [
+        "The white box is empty"
+      ],
+      [
+        "The blue box is false"
+      ],
+      [
+        "The empty boxes both have false statements"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The white box is true",
-      "The other two boxes are false",
-      "The other two boxes are empty"
+    "options": [
+      [
+        "The white box is true"
+      ],
+      [
+        "The other two boxes are false"
+      ],
+      [
+        "The other two boxes are empty"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "There are four boxes in this room",
-      "There is only one box in this room",
-      "The gems are in the true box"
+    "options": [
+      [
+        "There are four boxes in this room"
+      ],
+      [
+        "There is only one box in this room"
+      ],
+      [
+        "The gems are in the true box"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "There are three boxes in this room",
-      "Two boxes in this room are empty",
-      "This box is one of the two empty boxes"
+    "options": [
+      [
+        "There are three boxes in this room"
+      ],
+      [
+        "Two boxes in this room are empty"
+      ],
+      [
+        "This box is one of the two empty boxes"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "There are two false statements",
-      "This is the only true statement",
-      "The white box is empty"
+    "options": [
+      [
+        "There are two false statements"
+      ],
+      [
+        "This is the only true statement"
+      ],
+      [
+        "The white box is empty"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "There are two true boxes",
-      "There are two empty boxes",
-      "This box is empty"
+    "options": [
+      [
+        "There are two true boxes"
+      ],
+      [
+        "There are two empty boxes"
+      ],
+      [
+        "This box is empty"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "There is only one true box",
-      "Both statements written on the other boxes are false",
-      "The box with the most words does not have gems"
+    "options": [
+      [
+        "There is only one true box"
+      ],
+      [
+        "Both statements written on the other boxes are false"
+      ],
+      [
+        "The box with the most words does not have gems"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "There is only one true statement",
-      "A gems are in a box with a false statement",
-      "There are two true statements"
+    "options": [
+      [
+        "There is only one true statement"
+      ],
+      [
+        "A gems are in a box with a false statement"
+      ],
+      [
+        "There are two true statements"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "This box and the white box are both empty",
-      "This box and the blue box are both empty",
-      "The other two statements have identical wording"
+    "options": [
+      [
+        "This box and the white box are both empty"
+      ],
+      [
+        "This box and the blue box are both empty"
+      ],
+      [
+        "The other two statements have identical wording"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "This box is empty",
-      "This box is empty",
-      "This puzzle is harder than it seems"
+    "options": [
+      [
+        "This box is empty"
+      ],
+      [
+        "This box is empty"
+      ],
+      [
+        "This puzzle is harder than it seems"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "This box is empty",
-      "A box with a false statement is empty",
-      "There are two false statements"
+    "options": [
+      [
+        "This box is empty"
+      ],
+      [
+        "A box with a false statement is empty"
+      ],
+      [
+        "There are two false statements"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "This box is not empty.",
-      "This box contains gems.",
-      "All statements that contain the word 'gems' are false."
+    "options": [
+      [
+        "This box is not empty."
+      ],
+      [
+        "This box contains gems."
+      ],
+      [
+        "All statements that contain the word 'gems' are false."
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "This box is not blue",
-      "Every statement with the word blue is false",
-      "The black box and the blue box are empty"
+    "options": [
+      [
+        "This box is not blue"
+      ],
+      [
+        "Every statement with the word blue is false"
+      ],
+      [
+        "The black box and the blue box are empty"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "This box is the black box",
-      "This box is the blue box",
-      "The box that claims to be black has the gems"
+    "options": [
+      [
+        "This box is the black box"
+      ],
+      [
+        "This box is the blue box"
+      ],
+      [
+        "The box that claims to be black has the gems"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "This box is the middle box",
-      "The gems are in the middle box",
-      "This box is the middle box"
+    "options": [
+      [
+        "This box is the middle box"
+      ],
+      [
+        "The gems are in the middle box"
+      ],
+      [
+        "This box is the middle box"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "This box is the white box",
-      "This box is the black box",
-      "The blue box contains the gems"
+    "options": [
+      [
+        "This box is the white box"
+      ],
+      [
+        "This box is the black box"
+      ],
+      [
+        "The blue box contains the gems"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "This box's statement is both true and false",
-      "The blue box contains the gems if its statement is false",
-      "This statement is as true as the white box's statement"
+    "options": [
+      [
+        "This box's statement is both true and false"
+      ],
+      [
+        "The blue box contains the gems if its statement is false"
+      ],
+      [
+        "This statement is as true as the white box's statement"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "This is the black box",
-      "This is the black box",
-      "The black box is not empty"
+    "options": [
+      [
+        "This is the black box"
+      ],
+      [
+        "This is the black box"
+      ],
+      [
+        "The black box is not empty"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "This is the blue box",
-      "The blue box is true",
-      "The blue box is empty"
+    "options": [
+      [
+        "This is the blue box"
+      ],
+      [
+        "The blue box is true"
+      ],
+      [
+        "The blue box is empty"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "This is the only true box",
-      "The gems are in the other box with a true statement",
-      "One of the other boxes is true"
+    "options": [
+      [
+        "This is the only true box"
+      ],
+      [
+        "The gems are in the other box with a true statement"
+      ],
+      [
+        "One of the other boxes is true"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "This statement appears on another box",
-      "The blue box is empty",
-      "This statement appears on another box"
+    "options": [
+      [
+        "This statement appears on another box"
+      ],
+      [
+        "The blue box is empty"
+      ],
+      [
+        "This statement appears on another box"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "Two of these statements are true",
-      "The statement on the blue box is true",
-      "The gems are in a box with a true statement"
+    "options": [
+      [
+        "Two of these statements are true"
+      ],
+      [
+        "The statement on the blue box is true"
+      ],
+      [
+        "The gems are in a box with a true statement"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "You are in the parlor",
-      "This box is empty",
-      "The blue box is true"
+    "options": [
+      [
+        "You are in the parlor"
+      ],
+      [
+        "This box is empty"
+      ],
+      [
+        "The blue box is true"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "You will open this box and find it empty",
-      "A true box contains the gems",
-      "This box and the white box are both false"
+    "options": [
+      [
+        "You will open this box and find it empty"
+      ],
+      [
+        "A true box contains the gems"
+      ],
+      [
+        "This box and the white box are both false"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "Only one statement is true.",
-      "A box next to this box is true.",
-      "A box next to this box contains gems."
+    "options": [
+      [
+        "Only one statement is true."
+      ],
+      [
+        "A box next to this box is true."
+      ],
+      [
+        "A box next to this box contains gems."
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "A box that displays the word 'true' is false.",
-      "A box that displays the word 'gems' is empty.",
-      "The white box is true and does not contain gems."
+    "options": [
+      [
+        "A box that displays the word 'true' is false."
+      ],
+      [
+        "A box that displays the word 'gems' is empty."
+      ],
+      [
+        "The white box is true and does not contain gems."
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "There is only one true statement",
-      "The gems are in a box with a false statement",
-      "There are two true statements"
+    "options": [
+      [
+        "There is only one true statement"
+      ],
+      [
+        "The gems are in a box with a false statement"
+      ],
+      [
+        "There are two true statements"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "This box contains the gems.",
-      "This box does not contain the gems.",
-      "The other two boxes are true."
+    "options": [
+      [
+        "This box contains the gems."
+      ],
+      [
+        "This box does not contain the gems."
+      ],
+      [
+        "The other two boxes are true."
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "This box is blue.",
-      "The gems are in a true box.",
-      "This box is black."
+    "options": [
+      [
+        "This box is blue."
+      ],
+      [
+        "The gems are in a true box."
+      ],
+      [
+        "This box is black."
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "A box with a true statement contains the gems\nA box with a false statement contains the gems\nA box mentioning the word \"true\" contains the gems",
-      "A box with only true statements contains the gems\nThe blue box contains the gems\nA box with a statement that is also on another box contains the gems",
-      "A box with a false statement contains the gems\nThe white box contains the gems\nA box mentioning a specific color contains the gems"
+    "options": [
+      [
+        "A box with a true statement contains the gems",
+        "A box with a false statement contains the gems",
+        "A box mentioning the word \"true\" contains the gems"
+      ],
+      [
+        "A box with only true statements contains the gems",
+        "The blue box contains the gems",
+        "A box with a statement that is also on another box contains the gems"
+      ],
+      [
+        "A box with a false statement contains the gems",
+        "The white box contains the gems",
+        "A box mentioning a specific color contains the gems"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "A box with a true statement is empty\nA box with a false statement is empty\nThe white box is empty",
-      "A box with only true statements is empty\nThe black box is empty\nA box with a statement that is also on another box is empty",
-      "<p>A box with more than one false statement is empty\nThe black box is empty\nA box with no true statements is empty"
+    "options": [
+      [
+        "A box with a true statement is empty",
+        "A box with a false statement is empty",
+        "The white box is empty"
+      ],
+      [
+        "A box with only true statements is empty",
+        "The black box is empty",
+        "A box with a statement that is also on another box is empty"
+      ],
+      [
+        "<p>A box with more than one false statement is empty",
+        "The black box is empty",
+        "A box with no true statements is empty"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "A statement with an odd number of words is always true\nThe gems are in the box with the most words",
-      "False statements have less than six words\nThat's not true",
-      "This box has gems"
+    "options": [
+      [
+        "A statement with an odd number of words is always true",
+        "The gems are in the box with the most words"
+      ],
+      [
+        "False statements have less than six words",
+        "That's not true"
+      ],
+      [
+        "This box has gems"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "All boxes displaying the word \"empty\" are empty\nAll statements displaying the word \"true\" are true",
-      "All boxes displaying the word \"gems\" contain gems\nAll statements displaying the word \"word\" contain words",
-      "All statements displaying the word \"boxes\" are false.\nAll statements displaying the word \"statements\" are true."
+    "options": [
+      [
+        "All boxes displaying the word \"empty\" are empty",
+        "All statements displaying the word \"true\" are true"
+      ],
+      [
+        "All boxes displaying the word \"gems\" contain gems",
+        "All statements displaying the word \"word\" contain words"
+      ],
+      [
+        "All statements displaying the word \"boxes\" are false.",
+        "All statements displaying the word \"statements\" are true."
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "Both of these statements are true\nThe gems are in this box",
-      "The gems are not in the blue box\nThe gems are not in the black box",
-      "The gems are in a box with a false statement\nBoth statements on the blue box are true"
+    "options": [
+      [
+        "Both of these statements are true",
+        "The gems are in this box"
+      ],
+      [
+        "The gems are not in the blue box",
+        "The gems are not in the black box"
+      ],
+      [
+        "The gems are in a box with a false statement",
+        "Both statements on the blue box are true"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "Only one of the statements on this box are false\nThe gems are in the white box",
-      "Only one of the statements on this box are true\nThe gems are in a box with a true statement",
-      "There are three false statements on boxes in this room"
+    "options": [
+      [
+        "Only one of the statements on this box are false",
+        "The gems are in the white box"
+      ],
+      [
+        "Only one of the statements on this box are true",
+        "The gems are in a box with a true statement"
+      ],
+      [
+        "There are three false statements on boxes in this room"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "Only one of the white box's statements is true\nThe black box contains the gems\nThe blue box is empty",
-      "Only one of the blue box's statements is true\nThe black box is empty\nThe gems are in a box with a true statement",
-      "Only one of this box's statements is true\nThe blue box contains the gems\nThe white box is empty"
+    "options": [
+      [
+        "Only one of the white box's statements is true",
+        "The black box contains the gems",
+        "The blue box is empty"
+      ],
+      [
+        "Only one of the blue box's statements is true",
+        "The black box is empty",
+        "The gems are in a box with a true statement"
+      ],
+      [
+        "Only one of this box's statements is true",
+        "The blue box contains the gems",
+        "The white box is empty"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "Only one of this box's statement is true\nThe gems are in a box with a true statement\nThe gems are in a box with two statements",
-      "The gems are in a box with a false statement\nThe gems are in a box next to this box",
-      "Only one of this box's statements are false\nThe gems are in a box with three statements\nThere are the same number of true and false statements on boxes"
+    "options": [
+      [
+        "Only one of this box's statement is true",
+        "The gems are in a box with a true statement",
+        "The gems are in a box with two statements"
+      ],
+      [
+        "The gems are in a box with a false statement",
+        "The gems are in a box next to this box"
+      ],
+      [
+        "Only one of this box's statements are false",
+        "The gems are in a box with three statements",
+        "There are the same number of true and false statements on boxes"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "Statements containing the word 'statements' are always true",
-      "Both statements on the black box are false",
-      "The gems are in the box with a true statement\nThis is the second statement on this box"
+    "options": [
+      [
+        "Statements containing the word 'statements' are always true"
+      ],
+      [
+        "Both statements on the black box are false"
+      ],
+      [
+        "The gems are in the box with a true statement",
+        "This is the second statement on this box"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The black box is true and it contains the gems",
-      "The black box is false\nThe above statement is false",
-      "The blue box is empty if it is false"
+    "options": [
+      [
+        "The black box is true and it contains the gems"
+      ],
+      [
+        "The black box is false",
+        "The above statement is false"
+      ],
+      [
+        "The blue box is empty if it is false"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The gems are in a box with two statements\nThat is true",
-      "The gems are in the blue box",
-      "The blue box has at least one true statement\nThe white box has at least one true statement"
+    "options": [
+      [
+        "The gems are in a box with two statements",
+        "That is true"
+      ],
+      [
+        "The gems are in the blue box"
+      ],
+      [
+        "The blue box has at least one true statement",
+        "The white box has at least one true statement"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The gems are in a box with the longest word.\n\"longest\" is the longest word on a box",
-      "The gems are in a box with the shortest word.\n\"A\" is the shortest word on a box",
-      "There are words on the box with the gems.\nThis box does not contain the gems"
+    "options": [
+      [
+        "The gems are in a box with the longest word.",
+        "\"longest\" is the longest word on a box"
+      ],
+      [
+        "The gems are in a box with the shortest word.",
+        "\"A\" is the shortest word on a box"
+      ],
+      [
+        "There are words on the box with the gems.",
+        "This box does not contain the gems"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The gems are in this box\nThe above statement is true",
-      "The gems are not in this box\nThe above statement is false",
-      "The top statement of each box is true\nThe above statement is true"
+    "options": [
+      [
+        "The gems are in this box",
+        "The above statement is true"
+      ],
+      [
+        "The gems are not in this box",
+        "The above statement is false"
+      ],
+      [
+        "The top statement of each box is true",
+        "The above statement is true"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The gems are not in the black box",
-      "The gems are in the blue box",
-      "Both of these statements are false\nThe statement on the white box is false"
+    "options": [
+      [
+        "The gems are not in the black box"
+      ],
+      [
+        "The gems are in the blue box"
+      ],
+      [
+        "Both of these statements are false",
+        "The statement on the white box is false"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The gems are not in this box\nThe gems are not in the white box",
-      "The gems are not in this box\nThe gems are in the blue box",
-      "The gems are not in this box\nThe gems are in the blue box"
+    "options": [
+      [
+        "The gems are not in this box",
+        "The gems are not in the white box"
+      ],
+      [
+        "The gems are not in this box",
+        "The gems are in the blue box"
+      ],
+      [
+        "The gems are not in this box",
+        "The gems are in the blue box"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The second statement on the black box is false.\nThe black box contains the gems",
-      "Every statement with the word blue is false.",
-      "Both statements on the blue box are true.\nThe blue box contains gems"
+    "options": [
+      [
+        "The second statement on the black box is false.",
+        "The black box contains the gems"
+      ],
+      [
+        "Every statement with the word blue is false."
+      ],
+      [
+        "Both statements on the blue box are true.",
+        "The blue box contains gems"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The statement matching this statement is on an empty box\nThe gems are in a box with a false statement\nThere is at least one true statement on this box",
-      "The gems are in a box with a true statement\nThe gems are in a box with a false statement",
-      "The statement matching this statement is on an empty box\nThe gems are in a box with three statements\nThere are an equal number of true and false statements"
+    "options": [
+      [
+        "The statement matching this statement is on an empty box",
+        "The gems are in a box with a false statement",
+        "There is at least one true statement on this box"
+      ],
+      [
+        "The gems are in a box with a true statement",
+        "The gems are in a box with a false statement"
+      ],
+      [
+        "The statement matching this statement is on an empty box",
+        "The gems are in a box with three statements",
+        "There are an equal number of true and false statements"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The statement matching this statement is true\nThe statement matching this statement is on a completely true box",
-      "The statement matching this statement is true\nThe statement matching this statement is on a box containing gems",
-      "The statement matching this statement is on a box containing gems\nThe statement matching this statement is on a completely true box"
+    "options": [
+      [
+        "The statement matching this statement is true",
+        "The statement matching this statement is on a completely true box"
+      ],
+      [
+        "The statement matching this statement is true",
+        "The statement matching this statement is on a box containing gems"
+      ],
+      [
+        "The statement matching this statement is on a box containing gems",
+        "The statement matching this statement is on a completely true box"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The statements on this box are either both true or both false.\nThis box is empty.",
-      "This box is white.",
-      "All statements on the blue box are true.\nThe box with no false statements has the gems"
+    "options": [
+      [
+        "The statements on this box are either both true or both false.",
+        "This box is empty."
+      ],
+      [
+        "This box is white."
+      ],
+      [
+        "All statements on the blue box are true.",
+        "The box with no false statements has the gems"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "The top statement on the white box is true.\nThe gems are not in this box.",
-      "Exactly two statements with the word 'true' are false.\nThe gems are not in this box.",
-      "Both statements on the white box are true.\nBoth statements on this box are true."
+    "options": [
+      [
+        "The top statement on the white box is true.",
+        "The gems are not in this box."
+      ],
+      [
+        "Exactly two statements with the word 'true' are false.",
+        "The gems are not in this box."
+      ],
+      [
+        "Both statements on the white box are true.",
+        "Both statements on this box are true."
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "The white box has a true statement.\nThe black box has a true statement.",
-      "The black box has a false statement.\nThe gems are not in the box with two false statements.",
-      "The blue box has two false statements.\nThe box with two true statements has the gems."
+    "options": [
+      [
+        "The white box has a true statement.",
+        "The black box has a true statement."
+      ],
+      [
+        "The black box has a false statement.",
+        "The gems are not in the box with two false statements."
+      ],
+      [
+        "The blue box has two false statements.",
+        "The box with two true statements has the gems."
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "The white box has exactly one true statement\nThe black box has no true statements",
-      "The gems are not in the black box\nThe above statement is true",
-      "The blue box has exactly one true statement\nThe gems are in the blue box"
+    "options": [
+      [
+        "The white box has exactly one true statement",
+        "The black box has no true statements"
+      ],
+      [
+        "The gems are not in the black box",
+        "The above statement is true"
+      ],
+      [
+        "The blue box has exactly one true statement",
+        "The gems are in the blue box"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "There are two statements on this box\nThey are both false",
-      "There are two statements on this box\nThe gems are in a box with no true statements",
-      "There are two statements on this box"
+    "options": [
+      [
+        "There are two statements on this box",
+        "They are both false"
+      ],
+      [
+        "There are two statements on this box",
+        "The gems are in a box with no true statements"
+      ],
+      [
+        "There are two statements on this box"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "There is no box that contains a mix of true and false statements\nThere is no box that displays 3 false statements\nThere is no box that displays a number that also appears on another box",
-      "There is no box that mentions a specific color\nThere is no box that displays 3 true statements",
-      "There is no box that is between 2 empty boxes\nThere is no box that contains a statement with less than 8 words\nThere is no box that displays exactly 1 true statement"
+    "options": [
+      [
+        "There is no box that contains a mix of true and false statements",
+        "There is no box that displays 3 false statements",
+        "There is no box that displays a number that also appears on another box"
+      ],
+      [
+        "There is no box that mentions a specific color",
+        "There is no box that displays 3 true statements"
+      ],
+      [
+        "There is no box that is between 2 empty boxes",
+        "There is no box that contains a statement with less than 8 words",
+        "There is no box that displays exactly 1 true statement"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "This box has at least two true statements\nThe black box has at least two true statements\nThe gems are in this box",
-      "Every statement on the blue box is false\nEvery statement on the black box is true\nThe gems are in this box",
-      "This is a true statement\nThis is a true statement\nThe gems are in this box"
+    "options": [
+      [
+        "This box has at least two true statements",
+        "The black box has at least two true statements",
+        "The gems are in this box"
+      ],
+      [
+        "Every statement on the blue box is false",
+        "Every statement on the black box is true",
+        "The gems are in this box"
+      ],
+      [
+        "This is a true statement",
+        "This is a true statement",
+        "The gems are in this box"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "This box has no false statements\nThe gems are in a box with a six word statement\nThis statement contains six words",
-      "The gems are in a box with a statement containing the word \"six\"\nThere is a box that contains a mix of true and false statements\nThis statement contains five words",
-      "The blue box contains exactly one false statement\nThe gems are in a box with a five word statement\nThis box has no true statements"
+    "options": [
+      [
+        "This box has no false statements",
+        "The gems are in a box with a six word statement",
+        "This statement contains six words"
+      ],
+      [
+        "The gems are in a box with a statement containing the word \"six\"",
+        "There is a box that contains a mix of true and false statements",
+        "This statement contains five words"
+      ],
+      [
+        "The blue box contains exactly one false statement",
+        "The gems are in a box with a five word statement",
+        "This box has no true statements"
+      ]
     ],
     "answer": 1
   },
   {
-    "statements": [
-      "This box is empty",
-      "This box is empty\nThe blue box is empty",
-      "This box is empty\nEvery statement with the word empty is false"
+    "options": [
+      [
+        "This box is empty"
+      ],
+      [
+        "This box is empty",
+        "The blue box is empty"
+      ],
+      [
+        "This box is empty",
+        "Every statement with the word empty is false"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "This is not an empty box\nThe gems are not in the black box",
-      "This statement is true\nThe above statement is false",
-      "The gems are in the black box\nThe gems are in the white box"
+    "options": [
+      [
+        "This is not an empty box",
+        "The gems are not in the black box"
+      ],
+      [
+        "This statement is true",
+        "The above statement is false"
+      ],
+      [
+        "The gems are in the black box",
+        "The gems are in the white box"
+      ]
     ],
     "answer": 0
   },
   {
-    "statements": [
-      "Two of the top statements are false\nOnly one bottom statement is false",
-      "The gems are in a box with a true top statement\nThe gems are in a box with a false bottom statement",
-      "Two of the top statements are true\nOnly one bottom statement is true"
+    "options": [
+      [
+        "Two of the top statements are false",
+        "Only one bottom statement is false"
+      ],
+      [
+        "The gems are in a box with a true top statement",
+        "The gems are in a box with a false bottom statement"
+      ],
+      [
+        "Two of the top statements are true",
+        "Only one bottom statement is true"
+      ]
     ],
     "answer": 2
   },
   {
-    "statements": [
-      "You will not solve this puzzle",
-      "Four statements on boxes in this room are true\nA box with one false statement contains gems",
-      "A box with a true statement contains the gems\nThis box does not contain the gems"
+    "options": [
+      [
+        "You will not solve this puzzle"
+      ],
+      [
+        "Four statements on boxes in this room are true",
+        "A box with one false statement contains gems"
+      ],
+      [
+        "A box with a true statement contains the gems",
+        "This box does not contain the gems"
+      ]
     ],
     "answer": 1
   }

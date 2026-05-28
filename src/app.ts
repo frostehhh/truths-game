@@ -105,8 +105,8 @@ function handleGuess(index: BoxIndex): void {
 
   const feedback = el('feedback');
   feedback.textContent = isCorrect
-    ? 'Correct! You found the prize.'
-    : `Wrong. The prize was in the ${BOX_LABELS[q.answer]}.`;
+    ? 'Correct! You found the gems.'
+    : `Wrong. The gems were in the ${BOX_LABELS[q.answer]}.`;
   feedback.className = `feedback ${isCorrect ? 'correct' : 'wrong'}`;
 
   const nextBtn = el<HTMLButtonElement>('next-btn');

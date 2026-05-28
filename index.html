@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2 Truths &amp; 1 Lie</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <header>
+      <h1>2 TRUTHS &amp; 1 LIE</h1>
+      <div class="meta-bar">
+        <span id="progress-text">Puzzle 1 of 10</span>
+        <span id="score-text">Score: 0</span>
+      </div>
+    </header>
+
+    <details class="rules">
+      <summary>RULES</summary>
+      <ul>
+        <li>There will always be at least one box which displays only <strong>true</strong> statements.</li>
+        <li>There will always be at least one box which displays only <strong>false</strong> statements.</li>
+        <li>Only one box has a prize within. The other two are always empty.</li>
+      </ul>
+    </details>
+
+    <p class="instruction">Which box holds the prize?</p>
+
+    <div class="boxes-container" id="boxes-container"></div>
+
+    <div class="feedback" id="feedback"></div>
+
+    <button class="next-btn" id="next-btn" hidden>NEXT PUZZLE →</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

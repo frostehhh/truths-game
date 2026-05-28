@@ -44,9 +44,13 @@ function render() {
     box.className = `box ${BOX_COLORS[i]}`;
     box.dataset.index = i;
     box.setAttribute('aria-label', `${BOX_LABELS[i]}: ${statement}`);
+    const lines = statement.split('\n').filter(l => l.trim());
+    const statementsHTML = lines
+      .map(l => `<span class="box-statement">${l}</span>`)
+      .join('<div class="stmt-divider"></div>');
     box.innerHTML = `
       <span class="box-label">${BOX_LABELS[i]}</span>
-      <span class="box-statement">${statement}</span>
+      ${statementsHTML}
     `;
     box.addEventListener('click', () => handleGuess(i));
     container.appendChild(box);

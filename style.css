@@ -217,8 +217,19 @@ details[open] .rules summary::after {
   font-weight: 600;
   letter-spacing: 0.03em;
   text-transform: uppercase;
-  white-space: pre-line;
 }
+
+.stmt-divider {
+  width: 60%;
+  height: 1px;
+  margin: 0.6rem auto;
+  opacity: 0.25;
+  background: currentColor;
+}
+
+.box.blue  .stmt-divider { background: var(--blue-text); }
+.box.white .stmt-divider { background: var(--white-text); }
+.box.black .stmt-divider { background: var(--black-text); }
 
 /* ── Box states after answer ── */
 .box.disabled {

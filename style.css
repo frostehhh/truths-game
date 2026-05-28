@@ -120,6 +120,38 @@ details[open] .rules summary::after {
   color: var(--text);
 }
 
+/* ── Filter ── */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.controls label {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  color: var(--text-dim);
+}
+
+.controls select {
+  background: var(--bg-2);
+  border: 1px solid #2a2a40;
+  border-radius: 4px;
+  color: var(--gold);
+  font-family: inherit;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  padding: 0.35rem 0.6rem;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.controls select:hover,
+.controls select:focus {
+  border-color: var(--gold);
+}
+
 /* ── Instruction ── */
 .instruction {
   font-size: 0.9rem;

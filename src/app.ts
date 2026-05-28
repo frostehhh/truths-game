@@ -6,6 +6,7 @@ interface Puzzle {
 }
 
 type BoxIndex = 0 | 1 | 2;
+type Filter = 'all' | 'single' | 'multiple';
 
 const BOX_COLORS = ['blue', 'white', 'black'] as const;
 const BOX_LABELS = ['Blue Box', 'White Box', 'Black Box'] as const;
@@ -20,6 +21,8 @@ const RESULT_MESSAGES: [number, number, string][] = [
 ];
 
 let questions: Puzzle[] = [];
+let filtered: Puzzle[] = [];
+let filter: Filter = 'all';
 let currentIndex = 0;
 let score = 0;
 let answered = false;
@@ -28,17 +31,30 @@ function el<T extends HTMLElement>(id: string): T {
   return document.getElementById(id) as T;
 }
 
+function isMultiStatement(puzzle: Puzzle): boolean {
+  return puzzle.options.some(o => Array.isArray(o) && o.length > 1);
+}
+
+function applyFilter(): void {
+  if (filter === 'single')   filtered = questions.filter(p => !isMultiStatement(p));
+  else if (filter === 'multiple') filtered = questions.filter(isMultiStatement);
+  else                            filtered = questions;
+  currentIndex = 0;
+  score = 0;
+}
+
 async function loadQuestions(): Promise<void> {
   const res = await fetch('/questions.json');
   questions = (await res.json()) as Puzzle[];
+  applyFilter();
   render();
 }
 
 function render(): void {
-  const q = questions[currentIndex];
+  const q = filtered[currentIndex];
   answered = false;
 
-  el('progress-text').textContent = `Puzzle ${currentIndex + 1} of ${questions.length}`;
+  el('progress-text').textContent = `Puzzle ${currentIndex + 1} of ${filtered.length}`;
   el('score-text').textContent = `Score: ${score}`;
 
   const feedback = el('feedback');
@@ -71,7 +87,7 @@ function handleGuess(index: BoxIndex): void {
   if (answered) return;
   answered = true;
 
-  const q = questions[currentIndex];
+  const q = filtered[currentIndex];
   const boxes = document.querySelectorAll<HTMLButtonElement>('.box');
   const isCorrect = index === q.answer;
 
@@ -95,7 +111,7 @@ function handleGuess(index: BoxIndex): void {
 
   const nextBtn = el<HTMLButtonElement>('next-btn');
   nextBtn.hidden = false;
-  nextBtn.textContent = currentIndex < questions.length - 1 ? 'NEXT PUZZLE →' : 'SEE RESULTS';
+  nextBtn.textContent = currentIndex < filtered.length - 1 ? 'NEXT PUZZLE →' : 'SEE RESULTS';
 }
 
 function showResults(): void {
@@ -104,7 +120,7 @@ function showResults(): void {
   el('boxes-container').innerHTML = `
     <div class="results">
       <h2>GAME OVER</h2>
-      <div class="final-score">${score} / ${questions.length}</div>
+      <div class="final-score">${score} / ${filtered.length}</div>
       <div class="score-label">Puzzles solved</div>
       <p class="result-message">${msg}</p>
     </div>
@@ -127,12 +143,18 @@ function restart(): void {
 }
 
 el('next-btn').addEventListener('click', () => {
-  if (currentIndex < questions.length - 1) {
+  if (currentIndex < filtered.length - 1) {
     currentIndex++;
     render();
   } else {
     showResults();
   }
+});
+
+el<HTMLSelectElement>('filter-select').addEventListener('change', (e) => {
+  filter = (e.target as HTMLSelectElement).value as Filter;
+  applyFilter();
+  render();
 });
 
 loadQuestions();
